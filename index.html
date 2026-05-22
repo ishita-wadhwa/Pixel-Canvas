@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Pixel Art Creator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Pixel Art Creator</h1>
+
+    <div class="app-container">
+        <div class="sidebar">
+            <div class="tool-section">
+                <div class="section-title">TOOLS</div>
+                <div class="tools-grid">
+                    <button class="tool-btn active" id="pencil-tool" data-tool="pen" title="Pencil">✏️</button>
+                    <button class="tool-btn" id="eraser-tool" data-tool="eraser" title="Eraser">🧹</button>
+                    <button class="tool-btn" id="bucket-tool" data-tool="fill" title="Bucket Fill">🪣</button>
+                </div>
+            </div>
+
+            <div class="tool-section">
+                <div class="section-title">COLORS</div>
+                <div id="color-palette"></div>
+                
+                <div class="custom-color-container">
+                    <label for="custom-color">Custom</label>
+                    <input type="color" id="custom-color" value="#000000">
+                </div>
+            </div>
+
+            <div class="tool-section">
+                <div class="section-title">GRID SIZE</div>
+                <select id="grid-size">
+                    <option value="16">16 x 16</option>
+                    <option value="32">32 x 32</option>
+                    <option value="64">64 x 64</option>
+                </select>
+            </div>
+
+            <button class="download-btn" id="export-btn">Download PNG</button>
+        </div>
+
+        <div class="canvas-container">
+            <canvas id="canvas"></canvas>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
